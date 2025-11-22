@@ -1,0 +1,108 @@
+﻿<div class="dashboard-content">
+    <h1>Dashboard Overview</h1>
+
+    <!-- Stats Cards -->
+    <div class="stats-container">
+        <div class="stat-card">
+            <div class="stat-icon">
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+            <div class="stat-info">
+                <h3>1,248</h3>
+                <p>Total Orders</p>
+            </div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">
+                <i class="fas fa-dollar-sign"></i>
+            </div>
+            <div class="stat-info">
+                <h3>$42,890</h3>
+                <p>Revenue</p>
+            </div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">
+                <i class="fas fa-users"></i>
+            </div>
+            <div class="stat-info">
+                <h3>8,742</h3>
+                <p>Customers</p>
+            </div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">
+                <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="stat-info">
+                <h3>24.8%</h3>
+                <p>Conversion</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Charts and Tables -->
+    <div class="content-grid">
+        <div class="chart-container">
+            <h2>Revenue Overview</h2>
+            <div class="chart">
+                <canvas id="revenueChart"></canvas>
+            </div>
+        </div>
+
+        <div class="recent-orders">
+            <h2>Recent Orders</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Date</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#ORD-001</td>
+                        <td>John Smith</td>
+                        <td>Nov 12, 2025</td>
+                        <td>$129.99</td>
+                        <td><span class="status completed">Completed</span></td>
+                    </tr>
+                    <tr>
+                        <td>#ORD-002</td>
+                        <td>Sarah Johnson</td>
+                        <td>Nov 11, 2025</td>
+                        <td>$89.99</td>
+                        <td><span class="status pending">Pending</span></td>
+                    </tr>
+                    <tr>
+                        <td>#ORD-003</td>
+                        <td>Michael Chen</td>
+                        <td>Nov 10, 2025</td>
+                        <td>$249.99</td>
+                        <td><span class="status shipped">Shipped</span></td>
+                    </tr>
+                    <tr>
+                        <td>#ORD-004</td>
+                        <td>Emma Rodriguez</td>
+                        <td>Nov 9, 2025</td>
+                        <td>$199.99</td>
+                        <td><span class="status completed">Completed</span></td>
+                    </tr>
+                    <tr>
+                        <td>#ORD-005</td>
+                        <td>David Wilson</td>
+                        <td>Nov 8, 2025</td>
+                        <td>$159.99</td>
+                        <td><span class="status pending">Pending</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
